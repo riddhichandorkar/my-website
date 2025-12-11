@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- AOS CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riddhi Chandorkar Portfolio</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header>
+        <div class="logo">Riddhi Chandorkar</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#work-experience">Internships</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Hello, I'm Riddhi Chandorkar</h1>
+        <h2>Electronics and Telecommunication Engineer</h2>
+        <p>Passionate about Firmware, Embedded Systems, IoT Applications, Cyber Security, Networking and Automotive Communication.</p>
+        <div class="hero-buttons-wrapper">
+            <a href="#contact" class="contact-btn">Get In Touch</a>
+            <div class="resume-linkedin">
+                <a href="https://drive.google.com/file/d/1D3Yzs4TbsOmMd4nu3gyQZFHxz5j1QJZS/view?usp=drivesdk" target="_blank" class="resume-btn">📄 Resume</a>
+                <a href="https://www.linkedin.com/in/riddhi-chandorkar-427b33257" target="_blank" class="linkedin-btn">🔗 LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section" data-aos="fade-up">
+        <div class="about-container" style="display: flex; flex-wrap: wrap; align-items: center; gap: 30px;">
+            
+            <!-- Left: About Me text + Education -->
+            <div class="about-text" style="flex: 1 1 400px; min-width: 300px;">
+                <h2>About Me</h2>
+                <p>
+                    I am a <strong>final-year Electronics and Telecommunication Engineering student</strong>.  
+                    I am passionate about developing innovative <strong>embedded systems</strong> and 
+                    <strong>IoT applications</strong>, with a focus on <strong>automotive communication protocols</strong>, 
+                    <strong>real-time system programming</strong>, and practical hands-on solutions.  
+                    My experience spans <strong>Embedded Systems, Networking, Automotive Middleware Development, Cybersecurity, Communication Protocols, basic PCB design and assembly, and fundamentals of Mechatronics</strong>.  
+                    I thrive on applying my skills to build efficient, real-time systems and practical engineering solutions.
+                </p>
+
+                <!-- Education Card -->
+                <div class="education-card" data-aos="fade-up" style="margin-top: 30px; padding: 20px; border: 2px solid #500073; border-radius: 15px; background-color: #f8f5fc; box-shadow: 0 6px 15px rgba(0,0,0,0.1); transition: transform 0.3s, box-shadow 0.3s;">
+                    <h3 style="font-size: 24px; font-weight: 700; color: #500073; margin-bottom: 15px;">Education 🎓</h3>
+                    <p><strong>Electronics and Telecommunication Engineering</strong></p>
+                    <p><strong>Bharati Vidyapeeth College of Engineering</strong></p>
+                    <p>🎓 Graduation : 2026</p>
+                    <p>📍 Navi Mumbai, India</p>
+                </div>
+            </div>
+
+            <!-- Right: Image and Name -->
+            <div class="about-image" style="flex: 1 1 350px; min-width: 300px; text-align: center; margin: 30px auto;">
+                <img src="images/my-photo.jpeg" alt="Riddhi Chandorkar" style="width: 300px; max-width: 80vw; height: auto; max-height: 80vw; object-fit: cover; border-radius: 50%; border: 3px solid teal; box-shadow: 0 6px 18px rgba(0,0,0,0.2); transition: transform 0.3s;">
+                <h3 style="margin-top: 20px; display: inline-block; padding: 8px 20px; font-size: 24px; font-weight: 700; color: #FFFFFF; background-color: steelblue; clip-path: polygon(15% 0%, 85% 0%, 100% 50%, 85% 100%, 15% 100%, 0% 50%); transition: transform 0.3s;">Riddhi Chandorkar</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects-section" data-aos="fade-up">
+        <div class="projects-container">
+            <h2>Featured Projects</h2>
+            <p class="projects-intro">
+                A showcase of my technical projects spanning embedded systems, IoT applications, automotive software, and hardware design solutions.
+            </p>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card ongoing">
+                    <div class="project-status">Ongoing / Professional</div>
+                    <h3>Software Development for Automotive Industry</h3>
+                    <p>Developing advanced automotive software solutions using modern C++ on Linux platforms with SOME/IP protocol implementation.</p>
+                    <div class="tech-stack">
+                        <span>C++</span>
+                        <span>Linux</span>
+                        <span>SOME/IP</span>
+                        <span>Nvidia Jetson Orin Nano</span>
+                    </div>
+                    <div class="project-date">Current</div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card completed">
+                    <div class="project-status">Completed / Academic</div>
+                    <h3>FPGA-Based Digital Logic Interfacing</h3>
+                    <p>Implemented complex digital logic circuits and interfaces using FPGA technology with Xilinx development tools.</p>
+                    <div class="tech-stack">
+                        <span>FPGA</span>
+                        <span>Xilinx</span>
+                        <span>Digital Logic</span>
+                        <span>Hardware Design</span>
+                    </div>
+                    <div class="project-date">April 2025</div>
+                </div>
+                <!-- Project 3 -->
+                <div class="project-card completed">
+                    <div class="project-status">Completed / IoT</div>
+                    <h3>Continuous Vehicle Health Monitoring System</h3>
+                    <p>Real-time vehicle health monitoring system using ESP32 microcontroller with sensor integration and data analytics.</p>
+                    <div class="tech-stack">
+                        <span>ESP32</span>
+                        <span>IoT</span>
+                        <span>Sensors</span>
+                        <span>Real-time Systems</span>
+                    </div>
+                    <div class="project-date">October 2024</div>
+                </div>
+                <!-- Project 4 -->
+                <div class="project-card completed">
+                    <div class="project-status">Completed / Embedded</div>
+                    <h3>Ultrasonic Distance Measuring Device</h3>
+                    <p>Precision distance measurement system using ultrasonic sensors with Arduino Uno microcontroller.</p>
+                    <div class="tech-stack">
+                        <span>Arduino Uno</span>
+                        <span>Ultrasonic Sensors</span>
+                        <span>C++</span>
+                        <span>Embedded Systems</span>
+                    </div>
+                    <div class="project-date">April 2024</div>
+                </div>
+                <!-- Project 5 -->
+                <div class="project-card completed">
+                    <div class="project-status">Completed / Security</div>
+                    <h3>Laser Security System</h3>
+                    <p>Advanced security system using laser diode technology with alarm integration and intrusion detection.</p>
+                    <div class="tech-stack">
+                        <span>Laser Diode</span>
+                        <span>Security Systems</span>
+                        <span>Electronics</span>
+                        <span>Alarm Systems</span>
+                    </div>
+                    <div class="project-date">November 2023</div>
+                </div>
+                <!-- Project 6 -->
+                <div class="project-card completed">
+                    <div class="project-status">Completed / IoT</div>
+                    <h3>IoT-based IR Remote Control</h3>
+                    <p>Internet-of-Things enabled infrared remote control system designed and simulated on Tinkercad platform.</p>
+                    <div class="tech-stack">
+                        <span>Arduino Uno</span>
+                        <span>IoT</span>
+                        <span>IR Communication</span>
+                        <span>Tinkercad</span>
+                    </div>
+                    <div class="project-date">August 2025</div>
+                </div>
+            </div>
+            <div class="projects-summary">
+                <span>Total Projects: 6</span>
+                <span>IoT Projects: 2</span>
+                <span>Embedded Systems: 3</span>
+                <span>Ongoing: 1</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Experience Section -->
+<section id="work-experience" class="work-experience-section" data-aos="fade-up">
+    <div class="work-container">
+        <h2>Work Experience</h2>
+
+        <!-- Job 1 -->
+        <div class="experience-card" data-aos="fade-right">
+            <div class="experience-header">
+                <h3>Embedded Product Development Intern</h3>
+                <span class="current-badge">Current</span>
+            </div>
+            <p class="company">Semiconware Technologies Pvt. Ltd.</p>
+            <p class="duration">🗓️ July 2025 – Present 📍 Mumbai</p>
+            <ul>
+                <li>Developed automotive middleware in <strong>C++</strong> on <strong>Linux</strong>.</li>
+                <li>Implemented <strong>CAN</strong> and <strong>VSOME/IP</strong> communication with service discovery.</li>
+                <li>Designed <strong>socket communication</strong> for reliable ECU data transfer.</li>
+                <li>Applied <strong>Boost libraries</strong> for advanced system programming.</li>
+            </ul>
+        </div>
+
+        <!-- Job 2 -->
+        <div class="experience-card" data-aos="fade-right" data-aos-delay="100">
+            <div class="experience-header">
+                <h3>Mechatronics Intern</h3>
+            </div>
+            <p class="company">TATA IIS Sponsored by Godrej & Boyce (Hybrid)</p>
+            <p class="duration">🗓️ March 2025 📍 Mumbai</p>
+            <ul>
+                <li>Hands-on experience with <strong>pneumatics, hydraulics, electropneumatics, and electrohydraulics</strong>.</li>
+                <li>Worked on <strong>PLC programming</strong> and <strong>I/O device integration</strong> for industrial automation.</li>
+                <li>Assisted in industrial system design and automation processes.</li>
+            </ul>
+        </div>
+
+        <!-- Job 3 -->
+        <div class="experience-card" data-aos="fade-right" data-aos-delay="200">
+            <div class="experience-header">
+                <h3>Electronic Intern</h3>
+            </div>
+            <p class="company">Techtron Electronics</p>
+            <p class="duration">🗓️ December 2024 📍 Mahape</p>
+            <ul>
+                <li>Assembled <strong>PCBs</strong> using soldering tools and SMT machines.</li>
+                <li>Handled components including stuffing, tinning, and terminal making.</li>
+                <li>Monitored and maintained <strong>SMT machine processors</strong> for PCB manufacturing.</li>
+            </ul>
+        </div>
+
+        <!-- Job 4 -->
+        <div class="experience-card" data-aos="fade-right" data-aos-delay="300">
+            <div class="experience-header">
+                <h3>Embedded System Intern</h3>
+            </div>
+            <p class="company">Acmegrade (Virtual)</p>
+            <p class="duration">🗓️ June 2025 – August 2025</p>
+            <ul>
+                <li>Gained experience with <strong>ATMega328p, 8051, ARM Cortex</strong>, and <strong>Arduino</strong> platforms.</li>
+                <li>Programmed embedded systems in <strong>Embedded C</strong>: GPIO, ADC, PWM, UART, I2C, SPI.</li>
+                <li>Executed practical projects: IoT circuits, LED control, and IoT-based IR remote control.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Skills Section -->
+<section id="skills" class="skills-section" data-aos="fade-up">
+    <div class="skills-container">
+        <h2>Technical Skills & Expertise</h2>
+        <p class="skills-intro">
+            My expertise spans embedded systems, automotive protocols, IoT applications, hardware, and software development.
+        </p>
+
+        <div class="skills-grid">
+            <!-- Programming Languages -->
+            <div class="skill-box" data-aos="zoom-in">
+                <h3>💻 Programming Languages</h3>
+                <ul>
+                    <li>C</li>
+                    <li>C++</li>
+                    <li>Embedded C</li>
+                    <li>Python (Basic)</li>
+                    <li>Object-Oriented Programming (OOP)</li>
+                    <li>MATLAB</li>
+                    <li>Socket Programming</li>
+                </ul>
+            </div>
+
+            <!-- Embedded & Firmware -->
+            <div class="skill-box" data-aos="zoom-in" data-aos-delay="100">
+                <h3>⚙️ Embedded & Firmware</h3>
+                <ul>
+                    <li>Microcontroller Programming (ATMega328p, 8051, ARM Cortex)</li>
+                    <li>Embedded System Design</li>
+                    <li>IoT Applications</li>
+                    <li>PCB Development & Assembly</li>
+                    <li>Embedded Linux Fundamentals</li>
+                    <li>Device-level Communication Basics</li>
+                </ul>
+            </div>
+
+            <!-- Networking -->
+            <div class="skill-box" data-aos="zoom-in" data-aos-delay="200">
+                <h3>🌐 Networking</h3>
+                <ul>
+                    <li>TCP/IP</li>
+                    <li>UDP</li>
+                    <li>ICMP</li>
+                    <li>Socket Programming (Client-Server)</li>
+                    <li>OSI Model</li>
+                    <li>Switching & Routing</li>
+                    <li>Subnetting & Network Topologies</li>
+                    <li>Routers & Switches</li>
+                </ul>
+            </div>
+
+            <!-- Automotive -->
+            <div class="skill-box" data-aos="zoom-in" data-aos-delay="300">
+                <h3>🚗 Automotive</h3>
+                <ul>
+                    <li>SOME/IP Protocol</li>
+                    <li>vsomeip Middleware</li>
+                    <li>CAN Communication</li>
+                    <li>Adaptive AUTOSAR (Beginner)</li>
+                </ul>
+            </div>
+
+            <!-- Tools & Platforms -->
+            <div class="skill-box" data-aos="zoom-in" data-aos-delay="400">
+                <h3>🛠 Tools & Platforms</h3>
+                <ul>
+                    <li>Linux (Ubuntu)</li>
+                    <li>Git & GitHub</li>
+                    <li>Wireshark</li>
+                    <li>VS Code</li>
+                    <li>Arduino IDE</li>
+                    <li>Xilinx Vivado</li>
+                    <li>MATLAB Simulink</li>
+                    <li>Tinkercad</li>
+                    <li>Basic Makefile Usage</li>
+                </ul>
+            </div>
+
+            <!-- Communication Protocols -->
+            <div class="skill-box" data-aos="zoom-in" data-aos-delay="500">
+                <h3>📡 Communication Protocols</h3>
+                <ul>
+                    <li>UART</li>
+                    <li>I2C</li>
+                    <li>SPI</li>
+                    <li>CAN</li>
+                    <li>SOME/IP</li>
+                    <li>TCP/IP</li>
+                    <li>UDP</li>
+                    <li>ICMP</li>
+                </ul>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="skill-box" data-aos="zoom-in" data-aos-delay="600">
+                <h3>🧩 Soft Skills</h3>
+                <ul>
+                    <li>Problem-solving</li>
+                    <li>Logical Thinking</li>
+                    <li>Debugging</li>
+                    <li>Teamwork</li>
+                    <li>Communication</li>
+                    <li>Creativity</li>
+                    <li>Learning & Adaptability</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Summary Boxes -->
+        <div class="skills-summary" data-aos="fade-up" data-aos-delay="700">
+            <div class="summary-box">
+                <h3>5+</h3>
+                <p>Programming Languages</p>
+            </div>
+            <div class="summary-box">
+                <h3>10+</h3>
+                <p>Projects Completed</p>
+            </div>
+            <div class="summary-box">
+                <h3>3</h3>
+                <p>Industry Internships</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+  <!-- Contact Section -->
+<section id="contact" class="contact-section" data-aos="fade-up">
+    <h2>Get In Touch</h2>
+    <p>Interested in collaborating on embedded systems projects, IoT applications, or automotive technology? I'd love to hear from you!</p>
+
+    <div class="contact-grid">
+        <!-- Email -->
+        <a href="mailto:riddhi.chandorkar1510@gmail.com" class="contact-box" data-aos="flip-left">
+            <h3>✉️ Email</h3>
+            <p>riddhi.chandorkar1510@gmail.com</p>
+        </a>
+
+        <!-- Phone -->
+        <a href="tel:+919223413004" class="contact-box" data-aos="flip-left" data-aos-delay="100">
+            <h3>📞 Phone</h3>
+            <p>+91 9223413004</p>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/riddhi-chandorkar-427b33257" target="_blank" class="contact-box" data-aos="flip-left" data-aos-delay="200">
+            <h3>🔗 LinkedIn</h3>
+            <p>riddhi-chandorkar</p>
+        </a>
+
+        <!-- Location -->
+        <a href="https://www.google.com/maps/place/Mumbai,+India" target="_blank" class="contact-box" data-aos="flip-left" data-aos-delay="300">
+            <h3>📍 Location</h3>
+            <p>Mumbai, India</p>
+        </a>
+    </div>
+
+    <h3 data-aos="fade-up" data-aos-delay="400">Ready to Start a Conversation?</h3>
+    <p data-aos="fade-up" data-aos-delay="500">Whether you have a project idea, job opportunity, or just want to connect, I'm always excited to discuss innovative technologies and potential collaborations.</p>
+
+    <a href="mailto:riddhi.chandorkar1510@gmail.com" class="contact-btn" data-aos="fade-up" data-aos-delay="600">Send Email</a>
+</section>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+    <!-- AOS JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000, // animation duration
+            once: true
+        });
+    </script>
+</body>
+</html>
